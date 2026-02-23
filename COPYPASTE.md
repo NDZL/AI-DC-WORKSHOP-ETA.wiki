@@ -132,7 +132,7 @@ add AIDCSDK initialize -105-  fun initZETA()
 build.gradle
 add  BARCODE MODEL -200-
 
-implementation("com.zebra.ai.models:barcode-localizer:5.0.2@aar")
+    implementation("com.zebra.ai.models:barcode-localizer:5.0.2@aar")
 
 build.gradle
 add  AIDC SDK -201-
