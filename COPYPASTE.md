@@ -80,7 +80,7 @@ in private fun initZETA() -101-
 
 
 
-in activity -103-
+in activity -103- uncomment
 
 	lateinit var entityTrackerAnalyzer: EntityTrackerAnalyzer
 
