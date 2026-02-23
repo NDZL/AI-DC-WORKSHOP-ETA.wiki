@@ -148,8 +148,9 @@ add  AIDC SDK -201-
 STEP 0
 =========================================================================================
 starting with a generic, inline, anonymous analyzer
-=> 1st exercise: run in debug mode, set a breakpoint at line 137, watch `debugBMP` bitmap live
-=> 2nd exercise: change image resolution through the Settings activity and appreciate the change in the logcat
+- 1st exercise: run in debug mode, set a breakpoint at line 137, watch `debugBMP` bitmap live
+-  2nd exercise: change image resolution through the Settings activity and appreciate the change in the logcat
+   use #WORKSHOP filter
 
 
 
