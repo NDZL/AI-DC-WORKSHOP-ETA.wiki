@@ -47,6 +47,7 @@ ETA (body + link to camerax lifecycle)
 
 
 in onResume -102- add eta
+
             cameraController.setImageAnalysisAnalyzer(
                 workerExecutor,
                 entityTrackerAnalyzer as ImageAnalysis.Analyzer
